@@ -1,0 +1,258 @@
+.depositcontent[data-v-7aca8699] {
+    padding-top: .25333rem
+}
+
+.topcontent[data-v-7aca8699] {
+    background: #fff
+}
+
+.topcontent .depositeliststyle[data-v-7aca8699] {
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    padding: 0 .37333rem .26667rem;
+    padding-top: 0;
+    box-sizing: border-box;
+    background: #fff
+}
+
+.topcontent .depositeliststyle .listitem[data-v-7aca8699] {
+    box-sizing: border-box;
+    padding: 0 .53333rem;
+    height: 1.6rem;
+    border: .02667rem solid #eee;
+    border-radius: .10667rem .10667rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: .18667rem;
+    margin-top: .26667rem;
+    position: relative
+}
+
+.topcontent .depositeliststyle .listitem .imgwarper[data-v-7aca8699] {
+    width: .8rem;
+    height: .8rem
+}
+
+.topcontent .depositeliststyle .listitem .imgwarper img[data-v-7aca8699] {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: .10667rem
+}
+
+.topcontent .depositeliststyle .listitem .defaultfonts[data-v-7aca8699] {
+    text-align: center;
+    width: 100%;
+    color: #333;
+    margin-top: .16rem;
+    color: var(--primaryColor1)
+}
+
+.topcontent .depositeliststyle .listitem .activedfont[data-v-7aca8699] {
+    color: var(--primaryColor1)
+}
+
+.topcontent .depositeliststyle .listitem .activedicon[data-v-7aca8699] {
+    position: absolute;
+    right: -.02667rem;
+    bottom: -.02667rem
+}
+
+.topcontent .depositeliststyle .listitem .activedicon img[data-v-7aca8699] {
+    width: .42667rem;
+    height: .42667rem;
+    display: block
+}
+
+.topcontent .depositeliststyle .actived[data-v-7aca8699] {
+    border-color: var(--primaryColor1)
+}
+
+.middlecontent[data-v-7aca8699] {
+    background: #fff;
+    margin: .26667rem 0
+}
+
+.middlecontent .blockwarap[data-v-7aca8699] {
+    height: auto;
+    padding-left: .45333rem
+}
+
+.middlecontent .blockwarap .somesiziname[data-v-7aca8699] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 1.06667rem;
+    padding-right: .45333rem;
+    border-bottom: .01333rem solid #eee
+}
+
+.middlecontent .blockwarap .somesiziname .holdernames[data-v-7aca8699] {
+    color: #333;
+    font-size: .37333rem;
+    font-weight: 700;
+    letter-spacing: .02667rem
+}
+
+.middlecontent .payrouth[data-v-7aca8699] {
+    display: flex;
+    -webkit-align-content: center;
+    -ms-flex-line-pack: center;
+    align-content: center;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    padding: 0 .37333rem .26667rem;
+    padding-top: 0;
+    box-sizing: border-box
+}
+
+.middlecontent .payrouth .listitem[data-v-7aca8699] {
+    height: .93333rem;
+    border: .02667rem solid #999;
+    border-radius: .10667rem .10667rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: .18667rem;
+    margin-top: .26667rem;
+    position: relative;
+    color: #999;
+    padding: .05333rem .32rem
+}
+
+.middlecontent .payrouth .listitem .defaultfonts[data-v-7aca8699] {
+    color: #999
+}
+
+.middlecontent .payrouth .listitem .activedfont[data-v-7aca8699] {
+    color: var(--primaryColor1)
+}
+
+.middlecontent .payrouth .listitem .activedicon[data-v-7aca8699] {
+    position: absolute;
+    right: -.02667rem;
+    bottom: -.02667rem
+}
+
+.middlecontent .payrouth .listitem .activedicon img[data-v-7aca8699] {
+    width: .42667rem;
+    height: .42667rem;
+    display: block
+}
+
+.middlecontent .payrouth .actived[data-v-7aca8699] {
+    border-color: var(--primaryColor1)
+}
+
+.bottomcontent[data-v-7aca8699] {
+    background: #27283e;
+    margin-top: .26667rem
+}
+
+.bottomcontent .inputareas[data-v-7aca8699] {
+    padding: 0 .37333rem 0;
+    background: #fff
+}
+
+.bottomcontent .inputareas[data-v-7aca8699] .van-cell {
+    padding-left: 0;
+    padding-right: 0
+}
+
+.bottomcontent .inputareas[data-v-7aca8699] .van-field__control {
+    font-size: .64rem;
+    font-weight: 400;
+    width: 88%;
+    margin-left: .16rem
+}
+
+.bottomcontent .inputareas[data-v-7aca8699] .van-field__control::placeholder {
+    font-size: .2666rem
+}
+
+.bottomcontent .inputareas[data-v-7aca8699] .van-field__label {
+    width: unset;
+    margin-right: unset
+}
+
+.bottomcontent .inputareas[data-v-7aca8699] .van-field__label span {
+    display: inline-block;
+    margin-top: .13333rem;
+    font-size: .32rem
+}
+
+.bottomcontent .inputareas .notices[data-v-7aca8699] {
+    transition: all .5s;
+    color: #ec6452;
+    font-size: .32rem;
+    padding-left: .48rem;
+    opacity: 0;
+    background: #fff
+}
+
+.bottomcontent .inputareas .shownotices[data-v-7aca8699] {
+    height: .8rem;
+    line-height: .8rem;
+    opacity: 1
+}
+
+.bottomcontent .noticemessage[data-v-7aca8699] {
+    padding: 0 .42667rem;
+    padding-bottom: .26667rem;
+    padding-top: .26667rem;
+    background: #f8f8f8
+}
+
+.bottomcontent .noticemessage .firstlines[data-v-7aca8699] {
+    color: #333;
+    font-size: .32rem
+}
+
+.bottomcontent .noticemessage .firstlines .ehnoda[data-v-7aca8699] {
+    color: #fdb944;
+    font-size: .32rem;
+    font-weight: 700
+}
+
+.bottomcontent .noticemessage .firstlines .rnjufa[data-v-7aca8699] {
+    color: #333;
+    font-size: .24rem
+}
+
+.bottomcontent .noticemessage .secondlines[data-v-7aca8699] {
+    color: #999;
+    font-size: .32rem;
+    margin: .13333rem 0
+}
+
+.blockwarap[data-v-7aca8699] {
+    padding-left: .42667rem;
+    background: #fff
+}
+
+.blockwarap .headertitle[data-v-7aca8699] {
+    padding: .26667rem 0;
+    border-bottom: .01333rem solid #eee;
+    font-size: .37333rem;
+    color: #333;
+    font-weight: 700;
+    letter-spacing: .02667rem
+}
+
+.btnarea[data-v-7aca8699] {
+    width: 100%;
+    padding: .53333rem .37333rem 0;
+    box-sizing: border-box
+}
+
+.btnarea .applybtn[data-v-7aca8699] {
+    width: 100%;
+    border-radius: .10667rem .10667rem;
+    border: var(--primaryColor1)!important;
+    background: var(--primaryColor1)!important
+}

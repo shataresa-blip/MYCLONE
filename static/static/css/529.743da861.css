@@ -1,0 +1,200 @@
+.agentscontent .topcontents[data-v-056da8d2] {
+    background: linear-gradient(90deg,var(--primaryColor2),var(--primaryColor1));
+    background-blend-mode: normal,normal;
+    padding: .4rem .4rem 0;
+    padding-top: 1.86667rem;
+    padding-bottom: .53333rem
+}
+
+.agentscontent .topcontents .topslines1 .amountsprodix[data-v-056da8d2] {
+    color: #fff;
+    font-size: .37333rem;
+    margin-bottom: .42667rem
+}
+
+.agentscontent .topcontents .topslines1 .amounts[data-v-056da8d2] {
+    color: #fff;
+    font-size: .69333rem
+}
+
+.agentscontent .topcontents .msglists .lists[data-v-056da8d2] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: .8rem 0
+}
+
+.agentscontent .topcontents .msglists .lists .lines[data-v-056da8d2] {
+    flex-direction: column;
+    width: 3.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.agentscontent .topcontents .msglists .lists .lines .tops[data-v-056da8d2] {
+    color: #fff;
+    font-size: .32rem;
+    text-align: center;
+    margin-bottom: .26667rem
+}
+
+.agentscontent .topcontents .msglists .lists .lines .bottoms[data-v-056da8d2] {
+    color: #fff;
+    font-size: .32rem;
+    text-align: center;
+    white-space: nowrap;
+    opacity: .6
+}
+
+.agentscontent .topcontents .msglists .lists .dotslines[data-v-056da8d2] {
+    width: .01333rem;
+    height: .53333rem;
+    background: #fff;
+    opacity: .6
+}
+
+.agentscontent .topcontents .msglists .lists .dotslines .lines[data-v-056da8d2] {
+    flex-direction: column;
+    width: 3.2rem
+}
+
+.agentscontent .topcontents .msglists .lists .dotslines .lines .tops[data-v-056da8d2] {
+    color: #fff;
+    font-size: .32rem;
+    text-align: center;
+    margin-bottom: .26667rem
+}
+
+.agentscontent .topcontents .msglists .lists .dotslines .lines .bottoms[data-v-056da8d2] {
+    color: #fff;
+    font-size: .32rem;
+    text-align: center;
+    white-space: nowrap;
+    opacity: .6
+}
+
+.agentscontent .topcontents .msglists .lists .dotslines .middeldistance[data-v-056da8d2] {
+    margin: 0 .26667rem
+}
+
+.levelchange .level-item[data-v-056da8d2] {
+    background-color: #fff;
+    margin-bottom: .13333rem;
+    padding: 0 .4rem .4rem
+}
+
+.levelchange .level-item .top-wrap[data-v-056da8d2] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 1.33333rem;
+    border-bottom: .02667rem solid #f6f6f6
+}
+
+.levelchange .level-item .top-wrap .user-info[data-v-056da8d2] {
+    line-height: 1.33333rem
+}
+
+.levelchange .level-item .top-wrap .user-info .van-image[data-v-056da8d2] {
+    position: relative;
+    display: inline-block;
+    width: .90667rem;
+    height: .90667rem;
+    margin-right: .42667rem;
+    vertical-align: middle;
+    border-radius: 50%;
+    overflow: hidden
+}
+
+.levelchange .level-item .top-wrap .user-info .van-image img[data-v-056da8d2] {
+    width: .53333rem;
+    height: .53333rem;
+    display: block
+}
+
+.levelchange .level-item .top-wrap .user-info .name[data-v-056da8d2] {
+    font-family: PingFang-SC-Medium;
+    font-size: .42667rem;
+    font-weight: 400;
+    font-stretch: normal;
+    line-height: .42667rem;
+    letter-spacing: 0;
+    color: #333
+}
+
+.levelchange .level-item .top-wrap .phone[data-v-056da8d2] {
+    font-family: PingFang-SC-Medium;
+    font-size: .32rem;
+    font-weight: 400;
+    font-stretch: normal;
+    line-height: .32rem;
+    letter-spacing: 0;
+    color: #999
+}
+
+.levelchange .level-item .bottom-wrap[data-v-056da8d2] {
+    display: flex;
+    justify-content: space-between;
+    padding-top: .32rem
+}
+
+.levelchange .level-item .bottom-wrap .left-wrap[data-v-056da8d2] {
+    padding-left: .4rem;
+    font-family: PingFang-SC-Medium;
+    font-size: .32rem;
+    font-weight: 400;
+    font-stretch: normal;
+    letter-spacing: 0;
+    color: var(--primaryColor1);
+    line-height: .32rem;
+    white-space: nowrap
+}
+
+.levelchange .level-item .bottom-wrap .left-wrap .recharge[data-v-056da8d2] {
+    margin-bottom: .24rem
+}
+
+.levelchange .level-item .bottom-wrap .left-wrap .withdraw[data-v-056da8d2] {
+    font-family: PingFang-SC-Medium;
+    font-size: .32rem;
+    font-weight: 400;
+    font-stretch: normal;
+    letter-spacing: 0;
+    color: var(--primaryColor1);
+    line-height: .32rem
+}
+
+.levelchange .level-item .bottom-wrap .right-wrap[data-v-056da8d2] {
+    text-align: right
+}
+
+.levelchange .level-item .bottom-wrap .right-wrap .number[data-v-056da8d2] {
+    font-family: PingFang-SC-Medium;
+    font-size: .32rem;
+    font-weight: 400;
+    font-stretch: normal;
+    letter-spacing: 0;
+    color: #f78a0a;
+    line-height: .32rem;
+    margin-bottom: .24rem
+}
+
+.levelchange .level-item .bottom-wrap .right-wrap .time[data-v-056da8d2] {
+    font-family: PingFang-SC-Medium;
+    font-size: .32rem;
+    font-weight: 400;
+    font-stretch: normal;
+    letter-spacing: 0;
+    color: #999;
+    line-height: .32rem
+}
+
+.nodata[data-v-056da8d2] {
+    width: 100%;
+    color: #999;
+    text-align: center;
+    padding: .53333rem;
+    box-sizing: border-box
+}

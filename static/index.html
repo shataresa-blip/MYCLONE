@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lengnue — Wallet (clone)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">L</div>
+        <div class="title">
+          <strong>Lengnue</strong>
+          <small>Crypto wallet</small>
+        </div>
+      </div>
+      <nav class="contacts">
+        <a id="whatsapp-link" href="https://wa.me/256XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="telegram-link" href="https://t.me/yourhandle" target="_blank" rel="noopener">Telegram</a>
+        <a id="mailto-link" href="mailto:hello@example.com">Email</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="card balance-card">
+        <div class="balance-row">
+          <div>
+            <div class="label">Balance</div>
+            <div id="balance" class="amount">UGX 0</div>
+          </div>
+          <div class="actions">
+            <button id="rechargeBtn" class="btn primary">Recharge</button>
+            <button id="withdrawBtn" class="btn ghost">Withdraw</button>
+          </div>
+        </div>
+        <div class="network">
+          <div class="net-label">Network</div>
+          <select id="networkSelect">
+            <option value="bsc">BSC (BNB BEP-20)</option>
+            <option value="eth">Ethereum (ERC-20)</option>
+            <option value="tron">TRON (TRC-20)</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="card tx-history">
+        <h3>Recent activity</h3>
+        <div id="historyList" class="history-list">
+          <div class="empty">No transactions yet</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© Lengnue • Clone (editable)</div>
+      <div class="footer-links">
+        <a href="#" id="support">Support</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Recharge modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-panel">
+      <button class="close" id="closeModal">&times;</button>
+
+      <div id="modalStep1" class="modal-step">
+        <h2>Enter deposit amount</h2>
+        <p>Enter how much you want to deposit (in UGX)</p>
+        <input id="amountInput" type="number" placeholder="e.g. 100000" min="1" />
+        <label class="small">
+          Reference (optional)
+          <input id="referenceInput" type="text" placeholder="Sender name or ref (optional)" />
+        </label>
+        <div class="modal-actions">
+          <button id="toConfirm" class="btn primary">Confirm amount</button>
+        </div>
+      </div>
+
+      <div id="modalStep2" class="modal-step hidden">
+        <h2>Confirm & pay</h2>
+        <p class="muted">Scan the QR code below with your wallet app to pay</p>
+
+        <div class="confirm-row">
+          <div><strong>Amount</strong><div id="confirmAmount">UGX 0</div></div>
+          <div><strong>Network</strong><div id="confirmNetwork">BSC</div></div>
+        </div>
+
+        <div class="qr-wrap">
+          <img id="qrImage" alt="QR code for payment" />
+        </div>
+
+        <div class="modal-actions">
+          <button id="copyPayment" class="btn ghost">Copy Payment Info</button>
+          <button id="doneBtn" class="btn primary">I've paid</button>
+        </div>
+
+        <p class="small muted">Tip: After paying scan or provide TXID to confirm faster.</p>
+      </div>
+
+      <div id="modalStep3" class="modal-step hidden">
+        <h2>Payment submitted</h2>
+        <p>We logged your attempt. When the network confirms, your balance will update.</p>
+        <div class="modal-actions">
+          <button id="closeDone" class="btn primary">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

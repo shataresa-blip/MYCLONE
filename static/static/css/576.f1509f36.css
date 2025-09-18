@@ -1,0 +1,189 @@
+.fixedinners[data-v-1e092349] {
+    width: 100%;
+    height: 1.01333rem
+}
+
+.tophead[data-v-1e092349] {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background: #fff;
+    justify-content: space-between;
+    padding: .10667rem .26667rem;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 3;
+    box-shadow: 0 .05333rem .16rem 0 rgba(68,93,158,.11)
+}
+
+.tophead .lefthome[data-v-1e092349] {
+    justify-content: flex-start;
+    flex: 1
+}
+
+.tophead .lefthome img[data-v-1e092349] {
+    width: auto;
+    height: .77333rem
+}
+
+.tophead .middlehome[data-v-1e092349] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1
+}
+
+.containersblock[data-v-1e092349] {
+    padding: .26667rem;
+    width: 100%;
+    background: #fff;
+    box-sizing: border-box;
+    margin-top: .13333rem;
+    border-radius: .10667rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around
+}
+
+.containersblock .menulist[data-v-1e092349] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 2.18667rem
+}
+
+.containersblock .menulist .topimg[data-v-1e092349] {
+    width: .96rem;
+    height: .96rem
+}
+
+.containersblock .menulist .bottomfonts[data-v-1e092349] {
+    color: #333;
+    font-size: .32rem;
+    text-align: center
+}
+
+.noticelistsblocks[data-v-1e092349] {
+    height: 1.86667rem;
+    box-sizing: border-box;
+    margin-top: .16rem
+}
+
+.noticelistsblocks .listswraps[data-v-1e092349] {
+    background: #fff;
+    padding: .26667rem
+}
+
+.noticelistsblocks .listswraps[data-v-1e092349],.noticelistsblocks .notice-swipe[data-v-1e092349] {
+    height: 1.86667rem;
+    overflow: hidden;
+    box-sizing: border-box
+}
+
+.noticelistsblocks .van-swipe[data-v-1e092349] {
+    position: relative;
+    overflow: hidden;
+    transform: translateZ(0);
+    cursor: grab;
+    user-select: none
+}
+
+.noticelistsblocks .itermsstyles[data-v-1e092349] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    box-sizing: border-box;
+    padding: .26667rem;
+    background: #f8f8f8
+}
+
+.noticelistsblocks .itermsstyles .lefticons[data-v-1e092349] {
+    margin-right: .26667rem
+}
+
+.noticelistsblocks .itermsstyles .lefticons .imgstyle[data-v-1e092349] {
+    width: .8rem
+}
+
+.noticelistsblocks .itermsstyles .middlescontents[data-v-1e092349] {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: flex-start
+}
+
+.noticelistsblocks .itermsstyles .middlescontents .accountnums[data-v-1e092349] {
+    color: var(--primaryColor1);
+    font-size: .37333rem
+}
+
+.noticelistsblocks .itermsstyles .middlescontents .ordestatus[data-v-1e092349] {
+    color: #999;
+    font-size: .32rem
+}
+
+.noticelistsblocks .itermsstyles .nums[data-v-1e092349] {
+    color: #999;
+    font-size: .37333rem
+}
+
+.titlersblocks[data-v-1e092349] {
+    font-size: .42667rem;
+    color: #333;
+    font-weight: 700;
+    background: #fff;
+    padding: .26667rem;
+    box-sizing: border-box
+}
+
+.productionslists[data-v-1e092349] {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    box-sizing: border-box;
+    padding: .26667rem
+}
+
+.productionslists .productitems[data-v-1e092349] {
+    background: #fff;
+    width: 4.6rem;
+    margin-bottom: .26667rem
+}
+
+.productionslists .productitems[data-v-1e092349]:nth-child(2n) {
+    margin-left: .26667rem
+}
+
+.productionslists .productitems .ims[data-v-1e092349] {
+    width: 100%;
+    display: block
+}
+
+.productionslists .productitems .prefonts[data-v-1e092349] {
+    box-sizing: border-box;
+    padding: .16rem
+}
+
+.productionslists .productitems .prefonts .fonts[data-v-1e092349] {
+    color: #333;
+    font-size: .37333rem
+}
+
+.productionslists .productitems .desc[data-v-1e092349] {
+    color: #999;
+    font-size: .32rem
+}
+
+.productionslists .productitems .clamp2[data-v-1e092349] {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical
+}

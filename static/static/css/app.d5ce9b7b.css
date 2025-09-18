@@ -1,0 +1,293 @@
+.loadwrap[data-v-0926a996] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 999999999;
+    flex: 1;
+    flex-direction: columns;
+    flex-wrap: nowrap
+}
+
+.loadwrap .loadings[data-v-0926a996] {
+    width: 2.13333rem;
+    height: 2.13333rem;
+    background: transparent;
+    border-radius: .42667rem .42667rem;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.loadwrap .loadings .loading[data-v-0926a996] {
+    width: .85333rem;
+    height: .85333rem;
+    display: block;
+    font-size: 0;
+    color: var(--primaryColor1)
+}
+
+.loadwrap .loadings .loading div[data-v-0926a996] {
+    position: relative;
+    box-sizing: border-box;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background: transparent;
+    border-style: solid;
+    border-width: .05333rem;
+    border-radius: 100%;
+    -webkit-animation: ball-clip-rotate-multiple-rotate-0926a996 1s ease-in-out infinite;
+    animation: ball-clip-rotate-multiple-rotate-0926a996 1s ease-in-out infinite;
+    display: inline-block;
+    float: none
+}
+
+.loadwrap .loadings .loading div[data-v-0926a996]:first-child {
+    position: absolute;
+    width: .85333rem;
+    height: .85333rem;
+    border-right-color: transparent;
+    border-left-color: transparent
+}
+
+.loadwrap .loadings .loading div[data-v-0926a996]:last-child {
+    width: .42667rem;
+    height: .42667rem;
+    border-top-color: transparent;
+    border-bottom-color: transparent;
+    -webkit-animation-duration: .5s;
+    animation-duration: .5s;
+    animation-direction: reverse
+}
+
+@keyframes ball-clip-rotate-multiple-rotate-0926a996 {
+    0% {
+        -webkit-transform: translate(-50%,-50%) rotate(0deg);
+        transform: translate(-50%,-50%) rotate(0deg)
+    }
+
+    50% {
+        -webkit-transform: translate(-50%,-50%) rotate(180deg);
+        transform: translate(-50%,-50%) rotate(180deg)
+    }
+
+    to {
+        -webkit-transform: translate(-50%,-50%) rotate(1turn);
+        transform: translate(-50%,-50%) rotate(1turn)
+    }
+}
+
+.slide-left-enter-active[data-v-6faeecfa],.slide-left-leave-active[data-v-6faeecfa],.slide-right-enter-active[data-v-6faeecfa],.slide-right-leave-active[data-v-6faeecfa] {
+    will-change: transform;
+    transition: all .5s;
+    width: 100vw;
+    height: 100vh;
+    position: absolute
+}
+
+.slide-right-enter[data-v-6faeecfa] {
+    opacity: 0;
+    transform: translate3d(-100%,0,0)
+}
+
+.slide-left-enter[data-v-6faeecfa],.slide-right-leave-active[data-v-6faeecfa] {
+    opacity: 0;
+    transform: translate3d(100%,0,0)
+}
+
+.slide-left-leave-active[data-v-6faeecfa] {
+    opacity: 0;
+    transform: translate3d(-100%,0,0)
+}
+
+.loginrop {
+    overflow-y: scroll;
+    max-height: 8rem
+}
+
+.loginrop.el-dropdown-menu {
+    margin-top: 0!important;
+    box-shadow: unset!important;
+    border-radius: 0 0 .05333rem .05333rem!important;
+    border: unset!important
+}
+
+html {
+    -webkit-tap-highlight-color: 0
+}
+
+body .app,html {
+    color: #333;
+    font-family: -apple-system,BlinkMacSystemFont,Helvetica Neue,Helvetica,Segoe UI,Arial,Roboto,PingFang SC,miui,Hiragino Sans GB,Microsoft Yahei,sans-serif;
+    background-color: #f8f8f8
+}
+
+p {
+    margin: 0
+}
+
+.page-content {
+    padding-top: 1.25333rem
+}
+
+:not(.listswrap)::-webkit-scrollbar {
+    display: none;
+    opacity: 0
+}
+
+[theme=orange] .loginpage {
+    position: relative!important
+}
+
+[theme=orange] .loginpage .logincontent {
+    background: #fff!important;
+    position: relative!important;
+    height: 100vh;
+    box-sizing: border-box
+}
+
+[theme=orange] .loginpage .logincontent .cunstomerarea {
+    padding-bottom: 0!important
+}
+
+[theme=orange] .loginpage .logincontent .cunstomerarea .leftback {
+    margin-top: 0!important
+}
+
+[theme=orange] .loginpage .logincontent .cunstomerarea .leftback img {
+    -webkit-filter: invert(1) brightness(0);
+    filter: invert(1) brightness(0)
+}
+
+[theme=orange] .loginpage .logincontent .contents {
+    height: auto!important
+}
+
+[theme=orange] .loginpage .logincontent .innertransition {
+    position: relative!important
+}
+
+[theme=orange] .loginpage .logincontent .distanceline {
+    -webkit-box-pack: end!important;
+    -webkit-justify-content: end!important;
+    -ms-flex-pack: end!important;
+    justify-content: end!important;
+    padding-right: .8rem;
+    margin: 0!important
+}
+
+[theme=orange] .loginpage .logincontent .distanceline .inners {
+    border-radius: .21333rem
+}
+
+[theme=orange] .loginpage .logincontent .logintitles {
+    text-align: left!important;
+    color: #6a4d52!important
+}
+
+[theme=orange] .loginpage .logincontent .logininputarea .groups,[theme=orange] .loginpage .logincontent .logininputarea .inputsarea {
+    width: 100%!important
+}
+
+[theme=orange] .loginpage .logincontent .logininputarea .inputsarea {
+    border: .02667rem solid #c7c7cc;
+    box-sizing: border-box;
+    border-radius: .21333rem!important
+}
+
+[theme=orange] .loginpage .logincontent .logininputarea .inputsarea input {
+    color: #000!important
+}
+
+[theme=orange] .loginpage .logincontent .logininputarea .inputsarea input::-webkit-input-placeholder {
+    color: #666!important
+}
+
+[theme=orange] .loginpage .logincontent .logininputarea .inputsarea input::-moz-placeholder {
+    color: #666!important
+}
+
+[theme=orange] .loginpage .logincontent .logininputarea .inputsarea input:-ms-input-placeholder {
+    color: #666!important
+}
+
+[theme=orange] .loginpage .logincontent .logininputarea .inputsarea input::placeholder {
+    color: #666!important
+}
+
+[theme=orange] .loginpage .logincontent .logininputarea .lefticon img {
+    -webkit-filter: invert(1) brightness(0);
+    filter: invert(1) brightness(0)
+}
+
+[theme=orange] .loginpage .logincontent .pwdsomeopration {
+    padding: 0!important;
+    margin-top: .4rem!important
+}
+
+[theme=orange] .loginpage .logincontent .pwdsomeopration .pwdrember img {
+    -webkit-filter: invert(1) brightness(0);
+    filter: invert(1) brightness(0)
+}
+
+[theme=orange] .loginpage .logincontent .pwdsomeopration .rightfonts {
+    color: #6a4d52!important
+}
+
+[theme=orange] .loginpage .logincontent .bottombtn {
+    background: #6a4d52!important;
+    margin: .53333rem 0!important;
+    width: 100%!important;
+    border-radius: .21333rem!important;
+    height: auto!important;
+    line-height: normal!important;
+    padding: .32rem 0
+}
+
+[theme=orange] .loginpage .logincontent .wras .looklook {
+    color: #6a4d52!important;
+    margin-top: 0!important
+}
+
+[theme=orange] .loginpage .logincontent .twolines {
+    display: none!important
+}
+
+[theme=Brown] {
+    --primaryColor1: #706145;
+    --primaryColor2: #a2957d
+}
+
+[theme=OliveGreen] {
+    --primaryColor1: #47602d;
+    --primaryColor2: #7da553
+}
+
+[theme=Red] {
+    --primaryColor1: #fa3a34;
+    --primaryColor2: #ca226e
+}
+
+[theme=Bule] {
+    --primaryColor1: #135ecd;
+    --primaryColor2: #7da0d4
+}
+
+[theme=Purple] {
+    --primaryColor1: #6f1c8d;
+    --primaryColor2: #925ea1
+}
+
+[theme=orange] {
+    --primaryColor1: #6a4d52;
+    --primaryColor2: #6a4d52
+}

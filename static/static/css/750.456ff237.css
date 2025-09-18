@@ -1,0 +1,46 @@
+.menber_header[data-v-9148b47e] {
+    display: flex;
+    width: 100%;
+    height: 1.25333rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: all,.5s;
+    justify-content: flex-start
+}
+
+.menber_header .menber_header_back[data-v-9148b47e],.menber_header .menber_header_right[data-v-9148b47e] {
+    width: 30%;
+    height: 100%
+}
+
+.menber_header .menber_header_back .lefticon[data-v-9148b47e] {
+    padding-left: .58667rem;
+    display: flex;
+    align-items: center;
+    width: .8rem;
+    height: 100%
+}
+
+.menber_header .menber_header_back .lefticon img[data-v-9148b47e] {
+    width: .26667rem;
+    height: .42667rem;
+    display: block
+}
+
+.menber_header .menber_header_center[data-v-9148b47e] {
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: .42667rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis
+}
+
+.menber_header .menber_header_right .rightcontent[data-v-9148b47e] {
+    padding-right: 1.06667rem;
+    font-weight: 700
+}

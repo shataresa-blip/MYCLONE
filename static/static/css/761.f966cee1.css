@@ -1,0 +1,25 @@
+.van-tabbar[data-v-b55ddb8a] {
+    height: 1.30667rem
+}
+
+[data-v-b55ddb8a] .van-tabbar-item__icon {
+    margin-bottom: .10667rem;
+    font-size: .58667rem
+}
+
+[data-v-b55ddb8a] .van-tabbar-item__icon img {
+    height: .53333rem
+}
+
+[data-v-b55ddb8a] .van-tabbar-item__text {
+    font-size: .32rem;
+    white-space: nowrap
+}
+
+[data-v-b55ddb8a] .van-tabbar-item--active {
+    color: var(--primaryColor1)
+}
+
+.layout-footer[data-v-6b6697bc] {
+    padding-bottom: 1.30667rem
+}

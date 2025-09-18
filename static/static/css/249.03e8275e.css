@@ -1,0 +1,218 @@
+.topcontent[data-v-14289a7e] {
+    position: relative;
+    height: 5.86667rem;
+    background: linear-gradient(90deg,var(--primaryColor2),var(--primaryColor1));
+    background-blend-mode: normal,normal
+}
+
+.topcontent .innercontent[data-v-14289a7e] {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%
+}
+
+.topcontent .innercontent .topinner[data-v-14289a7e] {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: .49333rem;
+    margin-top: 1.21333rem
+}
+
+.topcontent .innercontent .topinner .avatar[data-v-14289a7e] {
+    width: 1.70667rem;
+    height: 1.70667rem;
+    margin-right: .36rem;
+    border-radius: 50%;
+    background: #fff
+}
+
+.topcontent .innercontent .topinner .avatar img[data-v-14289a7e] {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%
+}
+
+.topcontent .innercontent .topinner .usermesssage[data-v-14289a7e] {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    height: 1.70667rem;
+    padding: .25333rem 0 .29333rem;
+    box-sizing: border-box;
+    color: #fff
+}
+
+.topcontent .innercontent .topinner .usermesssage .usernames[data-v-14289a7e] {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: .50667rem;
+    font-weight: 700;
+    margin-bottom: .30667rem
+}
+
+.topcontent .innercontent .topinner .usermesssage .userprifatemsg[data-v-14289a7e] {
+    font-size: .34667rem
+}
+
+.topcontent .innercontent .topinner .usermesssage img[data-v-14289a7e] {
+    width: .8rem;
+    height: .32rem;
+    display: block;
+    margin-left: .16rem
+}
+
+.middleinner[data-v-14289a7e] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 .92rem 0 .64rem;
+    color: #fff;
+    margin-top: .4rem;
+    margin-bottom: .58667rem
+}
+
+.middleinner .leftinner[data-v-14289a7e] {
+    flex: 1
+}
+
+.middleinner .leftinner .toptitle[data-v-14289a7e] {
+    font-size: .32rem;
+    font-weight: 700;
+    margin-bottom: .36rem
+}
+
+.middleinner .leftinner .bottomtitle p[data-v-14289a7e] {
+    font-size: .32rem;
+    display: inline-block
+}
+
+.middleinner .leftinner .bottomtitle p[data-v-14289a7e]:first-child {
+    font-size: .32rem;
+    margin-right: .16rem
+}
+
+.middleinner .leftinner .bottomtitle p[data-v-14289a7e]:nth-child(2) {
+    font-size: .48rem;
+    font-weight: 700
+}
+
+.middleinner .rightinner[data-v-14289a7e] {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: space-around
+}
+
+.middleinner .rightinner .moneylist[data-v-14289a7e] {
+    flex-direction: column;
+    justify-content: center;
+    display: flex;
+    align-items: center
+}
+
+.middleinner .rightinner .moneylist img[data-v-14289a7e] {
+    width: 1.17333rem;
+    height: 1.17333rem;
+    display: block
+}
+
+.middleinner .rightinner .moneylist p[data-v-14289a7e] {
+    margin-top: .10667rem;
+    font-size: .29333rem
+}
+
+.floatpageblock[data-v-14289a7e] {
+    position: absolute;
+    right: 0;
+    top: .88rem;
+    z-index: 1;
+    background: transparent;
+    display: flex;
+    align-items: center
+}
+
+.floatpageblock .message[data-v-14289a7e] {
+    margin-right: .53333rem
+}
+
+.floatpageblock .message img[data-v-14289a7e] {
+    width: 100%;
+    height: 100%
+}
+
+.floatpageblock .floatdots[data-v-14289a7e] {
+    width: .53333rem;
+    height: .53333rem;
+    position: relative
+}
+
+.menulistblocks[data-v-14289a7e] {
+    background: #fff;
+    padding: .53333rem;
+    box-sizing: border-box
+}
+
+.menulistblocks .rightinner[data-v-14289a7e] {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: space-around
+}
+
+.menulistblocks .rightinner .moneylist[data-v-14289a7e] {
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 2.93333rem;
+    height: 1.73333rem;
+    display: flex;
+    align-items: center
+}
+
+.menulistblocks .rightinner .moneylist img[data-v-14289a7e] {
+    width: .8rem;
+    height: .8rem;
+    display: block
+}
+
+.menulistblocks .rightinner .moneylist p[data-v-14289a7e] {
+    margin-top: .10667rem;
+    font-size: .29333rem;
+    color: #333;
+    text-align: center
+}
+
+.pages[data-v-14289a7e] {
+    padding: .26667rem;
+    box-sizing: border-box;
+    padding-bottom: 1.6rem
+}
+
+.pages .minesblocks[data-v-14289a7e] {
+    border-radius: .16rem;
+    overflow: hidden
+}
+
+.pages .minesblocks .bottomcontent .van-cell[data-v-14289a7e] {
+    background: #fff;
+    display: flex;
+    align-items: center
+}
+
+.pages .minesblocks .bottomcontent .van-cell .custom-title[data-v-14289a7e] {
+    color: #333;
+    font-size: .32rem;
+    margin-left: .26667rem
+}
+
+.pages .minesblocks .bottomcontent .van-cell .fonticoin[data-v-14289a7e] {
+    width: .48rem;
+    height: .48rem
+}

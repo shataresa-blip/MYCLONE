@@ -1,0 +1,282 @@
+.distangape[data-v-0df9d76d] {
+    margin-top: .13333rem
+}
+
+.distangape .depositeliststyle[data-v-0df9d76d] {
+    width: 100%;
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    padding: 0 .37333rem .26667rem;
+    padding-top: 0;
+    box-sizing: border-box;
+    background: #fff
+}
+
+.distangape .depositeliststyle .listitem[data-v-0df9d76d] {
+    width: 2.10667rem;
+    height: 1.6rem;
+    border: .02667rem solid #eee;
+    border-radius: .10667rem .10667rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: .18667rem;
+    margin-top: .26667rem;
+    position: relative
+}
+
+.distangape .depositeliststyle .listitem .imgwarper[data-v-0df9d76d] {
+    width: .8rem;
+    height: .8rem
+}
+
+.distangape .depositeliststyle .listitem .imgwarper img[data-v-0df9d76d] {
+    width: 100%;
+    height: 100%;
+    display: block
+}
+
+.distangape .depositeliststyle .listitem .defaultfonts[data-v-0df9d76d] {
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+    font-size: .32rem
+}
+
+.distangape .depositeliststyle .listitem .clamp2[data-v-0df9d76d] {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical
+}
+
+.distangape .depositeliststyle .listitem .activedfont[data-v-0df9d76d] {
+    color: var(--primaryColor1)
+}
+
+.distangape .depositeliststyle .listitem .activedicon[data-v-0df9d76d] {
+    position: absolute;
+    right: -.02667rem;
+    bottom: -.02667rem
+}
+
+.distangape .depositeliststyle .listitem .activedicon img[data-v-0df9d76d] {
+    width: .42667rem;
+    height: .42667rem;
+    display: block
+}
+
+.distangape .depositeliststyle .actived[data-v-0df9d76d] {
+    border-color: var(--primaryColor1)
+}
+
+.bankblockareas[data-v-0df9d76d] {
+    margin-bottom: .32rem
+}
+
+.bankblockareas .bankcradlist[data-v-0df9d76d] {
+    background: #fff;
+    padding: 0 .42667rem;
+    margin-top: .26667rem
+}
+
+.bankblockareas .bankcradlist .titel[data-v-0df9d76d] {
+    color: #333;
+    font-size: .37333rem;
+    height: 1.22667rem;
+    line-height: 1.22667rem;
+    font-weight: 700
+}
+
+.bankblockareas .bankcradlist .bankmsg[data-v-0df9d76d] {
+    filter: opacity(1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 1.28rem;
+    border-top: .01333rem solid #eee;
+    border-bottom: .01333rem solid #eee
+}
+
+.bankblockareas .bankcradlist .bankmsg .lefts[data-v-0df9d76d] {
+    justify-content: flex-start;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center
+}
+
+.bankblockareas .bankcradlist .bankmsg .lefts img[data-v-0df9d76d] {
+    width: .64rem;
+    height: .64rem;
+    display: block;
+    margin-right: .26667rem
+}
+
+.bankblockareas .bankcradlist .bankmsg .lefts .bankname[data-v-0df9d76d] {
+    color: #333;
+    font-weight: 700;
+    font-size: .37333rem
+}
+
+.bankblockareas .bankcradlist .bankmsg .rights[data-v-0df9d76d] {
+    width: .42667rem;
+    height: .42667rem
+}
+
+.bankblockareas .bankcradlist .bankmsg .rights img[data-v-0df9d76d] {
+    display: block;
+    width: 100%;
+    height: 100%
+}
+
+.transblock[data-v-0df9d76d] {
+    background: #fff;
+    margin-top: .26667rem
+}
+
+.transblock .allmoners[data-v-0df9d76d] {
+    display: flex;
+    flex: 1;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    padding: 0 .4rem
+}
+
+.transblock .allmoners .inputbefore[data-v-0df9d76d] {
+    color: #333;
+    font-weight: 700;
+    font-size: .32rem
+}
+
+.transblock .allmoners .allmoney[data-v-0df9d76d] {
+    color: #a5a9b2;
+    font-size: .32rem;
+    white-space: nowrap;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end
+}
+
+.fields[data-v-0df9d76d] {
+    margin-top: .26667rem
+}
+
+.fields[data-v-0df9d76d] .van-field {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 2.666667vw 4.266667vw;
+    overflow: hidden;
+    color: #323233;
+    font-size: 3.733333vw;
+    line-height: 6.4vw;
+    background-color: #fff
+}
+
+.fields[data-v-0df9d76d] .van-field__label {
+    margin-bottom: .10667rem;
+    margin-right: unset;
+    width: auto
+}
+
+.fields[data-v-0df9d76d] .van-field__label span {
+    font-size: .37333rem;
+    font-weight: 700;
+    color: #494e56
+}
+
+.bottomblockbtn[data-v-0df9d76d] {
+    width: 100%;
+    padding: .53333rem .37333rem;
+    height: 2.26667rem;
+    box-sizing: border-box
+}
+
+.bottomblockbtn .applybtn[data-v-0df9d76d] {
+    width: 100%;
+    border-radius: .10667rem .10667rem;
+    border: var(--primaryColor1)!important;
+    background: var(--primaryColor1)!important
+}
+
+.bottomblockbtn .applybtn .van-button__text[data-v-0df9d76d] {
+    font-size: .48rem;
+    letter-spacing: .02667rem
+}
+
+.autotrans[data-v-0df9d76d] {
+    width: 100%;
+    height: 1.33333rem;
+    padding: .48rem .4rem;
+    background: transparent;
+    justify-content: space-between;
+    box-sizing: border-box;
+    margin-top: .26667rem;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.autotrans img[data-v-0df9d76d] {
+    width: .37333rem;
+    height: .37333rem;
+    display: block
+}
+
+.autotrans .autofonts[data-v-0df9d76d] {
+    color: #333;
+    font-size: .37333rem;
+    margin-left: .13333rem;
+    font-weight: 700
+}
+
+.modalstyle .innerfont[data-v-0df9d76d] {
+    font-size: .37333rem;
+    color: #666;
+    text-align: center;
+    margin-bottom: 1.33333rem;
+    margin-top: .58667rem;
+    padding: 0 .74667rem
+}
+
+.modalstyle .bottombtn[data-v-0df9d76d] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 .4rem .8rem;
+    box-sizing: border-box
+}
+
+.modalstyle .bottombtn .cancelbtn[data-v-0df9d76d] {
+    color: var(--primaryColor1)
+}
+
+.modalstyle .bottombtn .cancelbtn[data-v-0df9d76d],.modalstyle .bottombtn .setbtn[data-v-0df9d76d] {
+    border-radius: .13333rem .13333rem;
+    border: .02667rem solid var(--primaryColor1);
+    font-size: .37333rem;
+    width: 3.49333rem;
+    height: .96rem;
+    line-height: .96rem;
+    text-align: center
+}
+
+.modalstyle .bottombtn .setbtn[data-v-0df9d76d] {
+    background-color: var(--primaryColor1);
+    color: #fff
+}
+
+.noticefonts[data-v-0df9d76d] {
+    color: #a6aab3;
+    font-size: .32rem;
+    padding-left: .37333rem;
+    margin-top: .42667rem;
+    padding-bottom: .26667rem
+}
